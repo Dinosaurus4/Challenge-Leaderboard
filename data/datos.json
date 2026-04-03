@@ -3,10 +3,13 @@
     {
       "id": "RK001",
       "nombre": "Juan"
+<<<<<<< HEAD
     },
     {
       "id": "RK002",
       "nombre": "Alexander"
+=======
+>>>>>>> d7c299e (guardar cambios antes de actualizar con upstream/main)
     }
   ],
   "retos": [
@@ -19,12 +22,37 @@
       "estado": "EN_CURSO",
       "resultados": [
         {
+<<<<<<< HEAD
           "nombreParticipante": "Alexander",
+=======
+          "nombreParticipante": "Juan",
+>>>>>>> d7c299e (guardar cambios antes de actualizar con upstream/main)
           "puntosObtenidos": 100,
+          "posicion": 1
+        }
+      ]
+<<<<<<< HEAD
+    }
+  ],
+  "ultimoIdReto": 1
+=======
+    },
+    {
+      "id": 2,
+      "nombre": "Dinotask",
+      "descripcion": "Crea un reto y colocale puntos",
+      "puntosMaximos": 5,
+      "tiempoMinutos": 120,
+      "estado": "PENDIENTE",
+      "resultados": [
+        {
+          "nombreParticipante": "Juan",
+          "puntosObtenidos": 5,
           "posicion": 1
         }
       ]
     }
   ],
-  "ultimoIdReto": 1
+  "ultimoIdReto": 2
+>>>>>>> d7c299e (guardar cambios antes de actualizar con upstream/main)
 }
